@@ -1,7 +1,7 @@
 package envision_lang.lang.java;
 
-import java.util.HashMap;
 import java.util.Map;
+import java.util.WeakHashMap;
 
 /**
  * Effectively, an internal cache to keep track of all Java instances made
@@ -105,7 +105,7 @@ public class NativeInstanceCache {
      * The internal instance map which maps each EnvisionJavaObject to the
      * wrapped Java Object's integer hash code.
      */
-    private Map<Integer, EnvisionJavaObject> instanceMap = new HashMap<>();    
+    private Map<Integer, EnvisionJavaObject> instanceMap = new WeakHashMap<>();    
     //================
     // Static Methods
     //================
