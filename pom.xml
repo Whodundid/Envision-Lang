@@ -8,6 +8,14 @@
     <version>0.0.7-SNAPSHOT</version>
     <name>Envision-Lang</name>
     <packaging>jar</packaging>
+    <url>https://github.com/Whodundid/Envision-Lang</url>
+
+    <scm>
+        <connection>scm:git:https://github.com/Whodundid/Envision-Lang.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/Whodundid/Envision-Lang.git</developerConnection>
+        <url>https://github.com/Whodundid/Envision-Lang</url>
+        <tag>HEAD</tag>
+    </scm>
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
