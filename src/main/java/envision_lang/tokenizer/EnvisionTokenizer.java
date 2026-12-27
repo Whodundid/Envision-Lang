@@ -116,8 +116,8 @@ public class EnvisionTokenizer {
         cur = 0;
         lineIndex = lineNum;
         
-        // check for basic comment
-        if (currentLineSource.startsWith(COMMENT_SINGLE.operatorString)) {
+        // ignore indentation when checking for a comment, but count the entire source line
+        if (currentLineSource.stripLeading().startsWith(COMMENT_SINGLE.operatorString)) {
             documentIndex += currentLineSource.length() + 1;
             return parsedLineTokens;
         }
